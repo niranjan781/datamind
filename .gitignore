@@ -1,0 +1,19 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Streamlit config (optional)
+.streamlit/
+
+# Jupyter Notebook checkpoints (if any)
+.ipynb_checkpoints/
+
